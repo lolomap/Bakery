@@ -1,0 +1,40 @@
+{
+  "dialogues": [
+    {
+      "id": 1,
+      "character": "Персонаж2",
+      "text": "Я предлагаю 500 рублей",
+      "characterImage": "Placeholders/serf.png",
+      "options": [
+        {"text": "Как обычно.", "nextId": 2},
+        {"text": "--Торг--", "nextId": 3},
+        {"text": "Дальше", "nextId": 2}
+      ]
+    },
+    {
+      "id": 2,
+      "character": "Персонаж2",
+      "text": "Отлично.",
+      "characterImage": "Placeholders/serf.png",
+      "options": [
+        {"text": "Дальше", "nextId": 4}
+      ]
+    },
+    {
+      "id": 3,
+      "character": "Персонаж2",
+      "text": "(Успех!)\nЛадно, тогда 600.",
+      "characterImage": "Placeholders/serf.png",
+      "options": [
+        {"text": "Дальше", "nextId": 4}
+      ]
+    },
+    {
+      "id": 4,
+      "character": "Персонаж1",
+      "text": "Конец диалога",
+      "characterImage": "Placeholders/baker.png",
+      "options": []
+    }
+  ]
+}
